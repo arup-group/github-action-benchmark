@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796315235249,
+  "lastUpdate": 1796315238220,
   "entries": {
     "Rust Benchmark": [
       {
@@ -46200,6 +46200,41 @@ window.BENCHMARK_DATA = {
             "value": 13489.68744587003,
             "unit": "ns/iter",
             "extra": "iterations: 49649\ncpu: 13489.206852101754 ns\nthreads: 1"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "Pablo.Garcia-Valero@arup.com",
+            "name": "Pablo Garcia-Valero"
+          },
+          "committer": {
+            "email": "67552686+pgValero@users.noreply.github.com",
+            "name": "pgValero",
+            "username": "pgValero"
+          },
+          "distinct": true,
+          "id": "6aa5aff4e2279d3e28a13a7637c255048c468c8f",
+          "message": "fix(deps): upgrade minimatch to >=11.0.8 and glob to >=14.0.6",
+          "timestamp": "2026-12-03T17:26:43+01:00",
+          "tree_id": "68e41541d08d8cf27b19c990b99a3f4c586198b2",
+          "url": "https://github.com/arup-group/github-action-benchmark/commit/6aa5aff4e2279d3e28a13a7637c255048c468c8f"
+        },
+        "date": 1796315230779,
+        "tool": "googlecpp",
+        "benches": [
+          {
+            "name": "fib_10",
+            "value": 140.04520451263357,
+            "unit": "ns/iter",
+            "extra": "iterations: 4976074\ncpu: 140.02598996719104 ns\nthreads: 1"
+          },
+          {
+            "name": "fib_20",
+            "value": 17377.489054171296,
+            "unit": "ns/iter",
+            "extra": "iterations: 40335\ncpu: 17376.263989091356 ns\nthreads: 1"
           }
         ]
       }
