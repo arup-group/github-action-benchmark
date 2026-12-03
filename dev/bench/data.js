@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796315255842,
+  "lastUpdate": 1796315260159,
   "entries": {
     "Rust Benchmark": [
       {
@@ -56659,6 +56659,41 @@ window.BENCHMARK_DATA = {
           {
             "name": "fib/20",
             "value": 44814,
+            "unit": "ns",
+            "extra": "gctime=0\nmemory=0\nallocs=0\nparams={\"samples\":10000,\"seconds\":5,\"time_tolerance\":0.05,\"overhead\":0,\"gcsample\":false,\"gctrial\":true,\"evals\":1,\"memory_tolerance\":0.01,\"evals_set\":false}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "Pablo.Garcia-Valero@arup.com",
+            "name": "Pablo Garcia-Valero"
+          },
+          "committer": {
+            "email": "67552686+pgValero@users.noreply.github.com",
+            "name": "pgValero",
+            "username": "pgValero"
+          },
+          "distinct": true,
+          "id": "6aa5aff4e2279d3e28a13a7637c255048c468c8f",
+          "message": "fix(deps): upgrade minimatch to >=11.0.8 and glob to >=14.0.6",
+          "timestamp": "2026-12-03T17:26:43+01:00",
+          "tree_id": "68e41541d08d8cf27b19c990b99a3f4c586198b2",
+          "url": "https://github.com/arup-group/github-action-benchmark/commit/6aa5aff4e2279d3e28a13a7637c255048c468c8f"
+        },
+        "date": 1796315253119,
+        "tool": "julia",
+        "benches": [
+          {
+            "name": "fib/10",
+            "value": 286.46762589928056,
+            "unit": "ns",
+            "extra": "gctime=0\nmemory=0\nallocs=0\nparams={\"samples\":10000,\"seconds\":5,\"time_tolerance\":0.05,\"overhead\":0,\"gcsample\":false,\"gctrial\":true,\"evals\":278,\"memory_tolerance\":0.01,\"evals_set\":false}"
+          },
+          {
+            "name": "fib/20",
+            "value": 35863,
             "unit": "ns",
             "extra": "gctime=0\nmemory=0\nallocs=0\nparams={\"samples\":10000,\"seconds\":5,\"time_tolerance\":0.05,\"overhead\":0,\"gcsample\":false,\"gctrial\":true,\"evals\":1,\"memory_tolerance\":0.01,\"evals_set\":false}"
           }
