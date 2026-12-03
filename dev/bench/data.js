@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796311602099,
+  "lastUpdate": 1796311605214,
   "entries": {
     "Rust Benchmark": [
       {
@@ -19684,6 +19684,48 @@ window.BENCHMARK_DATA = {
           "url": "https://github.com/arup-group/github-action-benchmark/commit/b91c3a219a22fa6c2ba90b5c70c26e61f89751f7"
         },
         "date": 1796311595383,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkFib10",
+            "value": 275.6,
+            "unit": "ns/op",
+            "extra": "4416261 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkFib20",
+            "value": 34315,
+            "unit": "ns/op",
+            "extra": "35079 times\n4 procs"
+          },
+          {
+            "name": "BenchmarkFib20WithAuxMetric",
+            "value": 34567,
+            "unit": "ns/op\t         4.000 auxMetricUnits",
+            "extra": "35062 times\n4 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "67552686+pgValero@users.noreply.github.com",
+            "name": "pgValero",
+            "username": "pgValero"
+          },
+          "distinct": true,
+          "id": "b91c3a219a22fa6c2ba90b5c70c26e61f89751f7",
+          "message": "chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2\n\nBumps [cross-spawn](https://github.com/moxystudio/node-cross-spawn) from 7.0.6 to 7.1.2.\n- [Release notes](https://github.com/moxystudio/node-cross-spawn/releases)\n- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.6...v7.1.2)\n\n---\nupdated-dependencies:\n- dependency-name: cross-spawn\n  dependency-version: 7.1.2\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-03T16:26:03+01:00",
+          "tree_id": "8b1cf281fc44d4d89acd60ca95aa0916f2de5d6d",
+          "url": "https://github.com/arup-group/github-action-benchmark/commit/b91c3a219a22fa6c2ba90b5c70c26e61f89751f7"
+        },
+        "date": 1796311604762,
         "tool": "go",
         "benches": [
           {
