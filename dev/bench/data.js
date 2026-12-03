@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796311677892,
+  "lastUpdate": 1796315235249,
   "entries": {
     "Rust Benchmark": [
       {
@@ -30565,6 +30565,43 @@ window.BENCHMARK_DATA = {
             "range": "±0.26%",
             "unit": "ops/sec",
             "extra": "100 samples"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "Pablo.Garcia-Valero@arup.com",
+            "name": "Pablo Garcia-Valero"
+          },
+          "committer": {
+            "email": "67552686+pgValero@users.noreply.github.com",
+            "name": "pgValero",
+            "username": "pgValero"
+          },
+          "distinct": true,
+          "id": "6aa5aff4e2279d3e28a13a7637c255048c468c8f",
+          "message": "fix(deps): upgrade minimatch to >=11.0.8 and glob to >=14.0.6",
+          "timestamp": "2026-12-03T17:26:43+01:00",
+          "tree_id": "68e41541d08d8cf27b19c990b99a3f4c586198b2",
+          "url": "https://github.com/arup-group/github-action-benchmark/commit/6aa5aff4e2279d3e28a13a7637c255048c468c8f"
+        },
+        "date": 1796315227875,
+        "tool": "benchmarkjs",
+        "benches": [
+          {
+            "name": "fib(10)",
+            "value": 1534473,
+            "range": "±1.16%",
+            "unit": "ops/sec",
+            "extra": "93 samples"
+          },
+          {
+            "name": "fib(20)",
+            "value": 12930,
+            "range": "±0.45%",
+            "unit": "ops/sec",
+            "extra": "97 samples"
           }
         ]
       }
