@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796310838351,
+  "lastUpdate": 1796310840986,
   "entries": {
     "Rust Benchmark": [
       {
@@ -55835,6 +55835,42 @@ window.BENCHMARK_DATA = {
           {
             "name": "fib/20",
             "value": 44793,
+            "unit": "ns",
+            "extra": "gctime=0\nmemory=0\nallocs=0\nparams={\"samples\":10000,\"seconds\":5,\"time_tolerance\":0.05,\"overhead\":0,\"gcsample\":false,\"gctrial\":true,\"evals\":1,\"memory_tolerance\":0.01,\"evals_set\":false}"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "49699333+dependabot[bot]@users.noreply.github.com",
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]"
+          },
+          "committer": {
+            "email": "67552686+pgValero@users.noreply.github.com",
+            "name": "pgValero",
+            "username": "pgValero"
+          },
+          "distinct": true,
+          "id": "f8a8017ac7ecfa9594642eca92747aa3d7c08f08",
+          "message": "chore(deps-dev): bump the all_npm group across 1 directory with 7 updates\n\nBumps the all_npm group with 7 updates in the / directory:\n\n| Package | From | To |\n| --- | --- | --- |\n| [@types/node](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/HEAD/types/node) | `26.6.5` | `26.6.6` |\n| [@typescript-eslint/eslint-plugin](https://github.com/typescript-eslint/typescript-eslint/tree/HEAD/packages/eslint-plugin) | `8.72.0` | `8.74.0` |\n| [@typescript-eslint/parser](https://github.com/typescript-eslint/typescript-eslint/tree/HEAD/packages/parser) | `8.72.0` | `8.74.0` |\n| [eslint](https://github.com/eslint/eslint) | `10.13.0` | `10.15.0` |\n| [eslint-plugin-jest](https://github.com/jest-community/eslint-plugin-jest) | `29.17.0` | `29.17.1` |\n| [prettier](https://github.com/prettier/prettier) | `3.9.10` | `3.10.1` |\n| [rimraf](https://github.com/isaacs/rimraf) | `6.1.3` | `6.1.4` |\n\n\n\nUpdates `@types/node` from 26.6.5 to 26.6.6\n- [Release notes](https://github.com/DefinitelyTyped/DefinitelyTyped/releases)\n- [Commits](https://github.com/DefinitelyTyped/DefinitelyTyped/commits/HEAD/types/node)\n\nUpdates `@typescript-eslint/eslint-plugin` from 8.72.0 to 8.74.0\n- [Release notes](https://github.com/typescript-eslint/typescript-eslint/releases)\n- [Changelog](https://github.com/typescript-eslint/typescript-eslint/blob/main/packages/eslint-plugin/CHANGELOG.md)\n- [Commits](https://github.com/typescript-eslint/typescript-eslint/commits/v8.74.0/packages/eslint-plugin)\n\nUpdates `@typescript-eslint/parser` from 8.72.0 to 8.74.0\n- [Release notes](https://github.com/typescript-eslint/typescript-eslint/releases)\n- [Changelog](https://github.com/typescript-eslint/typescript-eslint/blob/main/packages/parser/CHANGELOG.md)\n- [Commits](https://github.com/typescript-eslint/typescript-eslint/commits/v8.74.0/packages/parser)\n\nUpdates `eslint` from 10.13.0 to 10.15.0\n- [Release notes](https://github.com/eslint/eslint/releases)\n- [Commits](https://github.com/eslint/eslint/compare/v10.13.0...v10.15.0)\n\nUpdates `eslint-plugin-jest` from 29.17.0 to 29.17.1\n- [Release notes](https://github.com/jest-community/eslint-plugin-jest/releases)\n- [Changelog](https://github.com/jest-community/eslint-plugin-jest/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/jest-community/eslint-plugin-jest/compare/v29.17.0...v29.17.1)\n\nUpdates `prettier` from 3.9.10 to 3.10.1\n- [Release notes](https://github.com/prettier/prettier/releases)\n- [Changelog](https://github.com/prettier/prettier/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/prettier/prettier/compare/3.9.10...3.10.1)\n\nUpdates `rimraf` from 6.1.3 to 6.1.4\n- [Changelog](https://github.com/isaacs/rimraf/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/isaacs/rimraf/compare/v6.1.3...v6.1.4)\n\n---\nupdated-dependencies:\n- dependency-name: \"@types/node\"\n  dependency-version: 26.6.6\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n  dependency-group: all_npm\n- dependency-name: \"@typescript-eslint/eslint-plugin\"\n  dependency-version: 8.74.0\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n  dependency-group: all_npm\n- dependency-name: \"@typescript-eslint/parser\"\n  dependency-version: 8.74.0\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n  dependency-group: all_npm\n- dependency-name: eslint\n  dependency-version: 10.15.0\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n  dependency-group: all_npm\n- dependency-name: eslint-plugin-jest\n  dependency-version: 29.17.1\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n  dependency-group: all_npm\n- dependency-name: prettier\n  dependency-version: 3.10.1\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n  dependency-group: all_npm\n- dependency-name: rimraf\n  dependency-version: 6.1.4\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n  dependency-group: all_npm\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-03T16:13:07+01:00",
+          "tree_id": "3bc66a8c3d132d1d443ad20e1ddf64dde1f50d12",
+          "url": "https://github.com/arup-group/github-action-benchmark/commit/f8a8017ac7ecfa9594642eca92747aa3d7c08f08"
+        },
+        "date": 1796310832914,
+        "tool": "julia",
+        "benches": [
+          {
+            "name": "fib/10",
+            "value": 204.36468646864685,
+            "unit": "ns",
+            "extra": "gctime=0\nmemory=0\nallocs=0\nparams={\"samples\":10000,\"seconds\":5,\"time_tolerance\":0.05,\"overhead\":0,\"gcsample\":false,\"gctrial\":true,\"evals\":606,\"memory_tolerance\":0.01,\"evals_set\":false}"
+          },
+          {
+            "name": "fib/20",
+            "value": 24006,
             "unit": "ns",
             "extra": "gctime=0\nmemory=0\nallocs=0\nparams={\"samples\":10000,\"seconds\":5,\"time_tolerance\":0.05,\"overhead\":0,\"gcsample\":false,\"gctrial\":true,\"evals\":1,\"memory_tolerance\":0.01,\"evals_set\":false}"
           }
